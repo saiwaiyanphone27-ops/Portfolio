@@ -16,8 +16,9 @@
 }
 
 body {
-  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen,
-    Ubuntu, Cantarell, sans-serif;
+  font-family:
+    -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu,
+    Cantarell, sans-serif;
   line-height: 1.6;
   color: var(--text-dark);
   background-color: var(--bg-white);
@@ -219,10 +220,9 @@ nav a:hover {
 }
 
 .about-image .image-placeholder img {
-  width: 100%;
-  height: auto;
+  width: fit-content;
+  height: fit-content;
   display: block;
-  object-fit: cover;
 }
 
 .section-title {
@@ -474,7 +474,9 @@ a img {
   justify-content: center;
   text-decoration: none;
   font-size: 20px;
-  transition: transform 0.3s ease, background-color 0.3s ease;
+  transition:
+    transform 0.3s ease,
+    background-color 0.3s ease;
 }
 
 .social-icon-contact:hover {
